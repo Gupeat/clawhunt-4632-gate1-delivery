@@ -1,0 +1,44 @@
+{
+  "project": 4632,
+  "title": "HANDOVER",
+  "frozen_utc": "2026-12-18T03:43:06.421Z",
+  "version": "v20 internal WIP",
+  "acceptance": "NOT ACCEPTED — Gate 1 incomplete; no formal Art/Verifier PASS; rights OPEN",
+  "master": {
+    "path": "4632_HANDOVER_v20_sanitized.blend",
+    "bytes": 5289071,
+    "sha256": "cd1d2f1b6468a4e7acfea0c6ef02980417324c2f6b937b081e247e45ab84da3f",
+    "source": "sanitized internal v20 master"
+  },
+  "files": [
+    {
+      "path": "4632_HANDOVER_v20_sanitized.blend",
+      "bytes": 5289071,
+      "sha256": "cd1d2f1b6468a4e7acfea0c6ef02980417324c2f6b937b081e247e45ab84da3f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4105,
+      "sha256": "ab8989a0ccfcdf308d617c7545351aee7aaa845fcfe6a4ee4469188f9a024ff6"
+    },
+    {
+      "path": "KNOWN-LIMITS.md",
+      "bytes": 4749,
+      "sha256": "97b6a79733b6eaf55ec36e986f9d077562a1599070724c2e731a320ca8dfcdc5"
+    },
+    {
+      "path": "evidence-summary.json",
+      "bytes": 2599,
+      "sha256": "5a0e2f96df3fb537296698138e8d85fdaf1dab08227db6c2cb7f551b91ebef13"
+    },
+    {
+      "path": "review/ART-PREREAD-v19.redacted.md",
+      "bytes": 7236,
+      "sha256": "7cd4be3d1cc4451f72b6df701b8e58dcc89987b335ab6da531518ecc58bd5fec"
+    }
+  ],
+  "notes": [
+    "No stills, animatic, MP4, 1080p frames, or final release bundle are included.",
+    "Independent provisional preread is redacted for local machine paths; substance unchanged."
+  ]
+}
