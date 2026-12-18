@@ -1,0 +1,58 @@
+{
+  "project": 4632,
+  "title": "HANDOVER",
+  "version": "v20 internal WIP",
+  "master_SHA256": "cd1d2f1b6468a4e7acfea0c6ef02980417324c2f6b937b081e247e45ab84da3f",
+  "bytes": 5289071,
+  "status": "NOT ACCEPTED — Gate 1 incomplete",
+  "signed_probe": {
+    "source": "probe_v20_cushion.jsonl",
+    "measured_rows": 84,
+    "budget_stop": true,
+    "complete_requested_range": false,
+    "elapsed_seconds": 220.87,
+    "note": "Capped sampled probe: 84 rows spanning frames 1–549; budget_stop=true; not all 720 frames and not acceptance."
+  },
+  "observations_from_rows": [
+    {
+      "test": "CT-07",
+      "window_s": [
+        428,
+        540
+      ],
+      "evaluated_rows": 61,
+      "min_gap_mm": 0.011,
+      "max_gap_mm": 135.53699999999998,
+      "rows_gap_within_tolerance": 46,
+      "max_vertex_inside_depth_mm": 0,
+      "sum_triangle_intersection_pairs": 0,
+      "limit_mm": 1.5,
+      "note": "Gap values are minimum over whole hand/core mesh pairs; gap > 1.5 mm late in window is not a valid grasp. Sample only; contact-zone adequacy is not certified here.",
+      "near_frames": "0.011 mm at sampled frames through 525; gap grows from 1.521 mm at 526 to 135.537 mm by 540."
+    },
+    {
+      "test": "CT-10",
+      "window_s": [
+        489,
+        522
+      ],
+      "evaluated_rows": 34,
+      "min_gap_mm": 0.053,
+      "max_gap_mm": 1.4580000000000002,
+      "rows_gap_within_tolerance": 34,
+      "max_vertex_inside_depth_mm": 0,
+      "sum_triangle_intersection_pairs": 0,
+      "limit_mm": 1.5,
+      "note": "Values are signed vertex/overlap diagnostics at mesh pairs; names alone do not prove an independently accepted soft-contact design.",
+      "near_frames": "Gap alternates and remains below 1.5 mm throughout this sampled window; minimum about 0.053 mm near frame 514. No inside depth or triangle overlap detected in these rows."
+    }
+  ],
+  "unresolved": [
+    "No formal Art Director PASS/FAIL on v20; provisional preread saw no new stills.",
+    "No independent Verifier acceptance; no full 720-frame or whole-body/environment certification.",
+    "No v20-approved low-resolution stills, animatic, final film, or 1080p render in this snapshot.",
+    "Documented remaining work: CT08 seat timing; CT11 cloth/body overlap; CT05 altered doctor-hand contact/timing pending art/product decision; CT09 is single-palm resting contact not two-handed grip.",
+    "Early release/re-grasp/self-dock transitions were not certified in the final capped probe.",
+    "Rights and clearances remain OPEN; no license or release is granted by publication of this WIP."
+  ]
+}
